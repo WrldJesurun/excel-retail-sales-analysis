@@ -171,7 +171,7 @@ Through this project, I strengthened my abilities in:
 
 ## Author
 
-**Jay Marshall**
+**Jesurun Marshall**
 
 Information Technology Student | University of South Carolina
 
