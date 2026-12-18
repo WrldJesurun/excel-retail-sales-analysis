@@ -117,7 +117,7 @@ Implement automated product validation procedures to prevent invalid transaction
 
 Detailed business reports provide supporting analysis of regional revenue, product categories, sales volume, and customer orders.
 
-![PivotTable Reports](PivotTables.png)
+![PivotTable Reports](PivotTable.png)
 
 ### Dynamic Product Search
 
