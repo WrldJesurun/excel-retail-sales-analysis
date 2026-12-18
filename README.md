@@ -1,5 +1,3 @@
-# excel-retail-sales-analysis
-An interactive retail sales and inventory intelligence dashboard built using Microsoft Excel, PivotTables, PivotCharts, dynamic KPIs, and slicers.
 # Retail Sales & Inventory Intelligence Dashboard
 
 ![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
@@ -89,7 +87,7 @@ The dashboard tracks four primary business metrics:
 - Total Units Sold
 - Average Order Value
 
-These metrics respond to connected dashboard filters, allowing users to explore different segments of the business.
+These metrics respond to connected dashboard filters, allowing users to explore different business segments.
 
 ## Key Findings
 
